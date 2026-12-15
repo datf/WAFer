@@ -19,6 +19,18 @@ updates:
     schedule:
       interval: "daily"
       time: "06:00"
+    groups:
+      production-minor-patch:
+        dependency-type: "production"
+        update-types:
+          - "minor"
+          - "patch"
+      production-major:
+        dependency-type: "production"
+        update-types:
+          - "major"
+      development-dependencies:
+        dependency-type: "development"
     labels:
       - "dependencies"
       - "python"
