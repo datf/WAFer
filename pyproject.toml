@@ -28,7 +28,7 @@ dev = [
     "httpx>=0.29.0",
 ]
 gpu = [
-    "bitsandbytes>=0.50.2",
+    "bitsandbytes>=0.51.0",
 ]
 
 [tool.setuptools.packages.find]
